@@ -1,0 +1,3 @@
+# The Jamo package list. jamo packages shows it, and jamo get NAME downloads one.
+# Each line: name | GitHub project | what it does
+tween | jamolang/tween | Easing curves and tweens for smooth movement in games
